@@ -6,7 +6,7 @@ tags: [number]
 cover: industrial-tokyo
 excerpt: Learn how to convert any number to an array of digits, as well as how to sum the digits and compute the digital root efficiently.
 listed: true
-dateModified: 2025-06-15
+dateModified: 2026-07-05
 ---
 
 Converting a number to an **array of digits** is fairly easy in JavaScript. All it requires is some string manipulation and array methods.
@@ -56,6 +56,7 @@ However, a **more efficient** way to compute the digital root is to use the modu
 
 ```js
 const digitalRoot = n => {
+  n = Math.abs(n);
   if (n === 0) return 0;
   if (n % 9 != 0) return n % 9;
   return 9;
